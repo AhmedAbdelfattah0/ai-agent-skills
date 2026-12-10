@@ -2,7 +2,7 @@
   "repo": "https://github.com/cloudflare/security-audit-skill.git",
   "ref": "main",
   "path": "skills/security-audit",
-  "commit": "c1c8a8c1471069fb0e188eeaff69b8e8db6564a8",
-  "syncedAt": "2026-10-27T14:29:47.825Z",
+  "commit": "b76cf16b6b6b9d386f37ca15dbc8b4d292c9a7f6",
+  "syncedAt": "2026-12-10T19:08:17.272Z",
   "note": "Vendored unmodified. Do not edit: scripts/sync-external.mjs overwrites this folder."
 }
